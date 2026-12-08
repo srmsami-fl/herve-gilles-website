@@ -4,4 +4,4 @@ Photos: put 1.jpg to 20.jpg in assets/images/ (see IMAGE-MAP.md for where each i
 Edit videos, subscriber count, socials and EVENTS in assets/js/videos.js. Replace YOUR-GITHUB-USERNAME in the canonical tags.
 Contact form is front-end only.
 
-My best client In France
+My best client In France.
